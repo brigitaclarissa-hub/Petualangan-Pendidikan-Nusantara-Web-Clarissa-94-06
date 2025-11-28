@@ -1,0 +1,564 @@
+.header {
+    height: 118px; 
+    width: auto;
+    background-image: url("ok.png"); 
+    background-size: cover;             
+    background-position: center;      
+    background-repeat: no-repeat;
+    align-items: center;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.navbar img {
+    height: 46px;
+    width: auto;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+    list-style: none;
+    align-items: center;
+    height: 70px;
+    gap: 9px;
+    background: rgba(243, 214, 255, 0.817);
+    backdrop-filter: blur(6px);
+    padding: 5px;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: visible;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-sdg {
+    display: none;
+    position: absolute;
+    top: 60px;
+    background: rgb(255, 250, 207);
+    padding: 10px;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.dropdown-sdg.show {
+    display: block;
+}
+
+.dropdown:hover .dropdown-sdg {
+    display: block;
+}
+
+.dropdown-sdg a {
+    transition: transform 0.2s ease;
+}
+
+.dropdown-sdg img:hover{
+    transform: scale(1.12);
+}
+
+
+@media only screen and (max-width : 768px) {
+    .dropdown-sdg {
+        position: absolute;
+        width: max-content;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+li{
+    float: none;
+}
+
+li a{
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+li a:hover{
+    background-color: rgb(96, 3, 171);
+    transform: scale(1.13);
+}
+
+
+/* Background pink lembut */
+.section-beranda {
+    background: #f9b3d1;
+    padding: 40px 20px;
+}
+
+/* Container dua kolom */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+/* Card putih rounded */
+.card {
+    background: white;
+    padding: 30px;
+    width: 45%;
+    min-width: 300px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+}
+
+/* Hover efek */
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Judul */
+.judul {
+    font-family: 'Poppins', sans-serif;
+    font-size: 32px;
+    color: #058c42;
+    margin: 0 0 10px 0;
+    text-align: center;
+}
+
+/* Subjudul */
+.subjudul {
+    font-size: 22px;
+    color: #058c42;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Isi teks */
+.isi {
+    font-size: 20px;
+    line-height: 1.8;
+    text-align: justify;
+    color: #444;
+}
+
+/* Gambar kotak */
+.gambar-box {
+    background: #fff;
+    padding: 10px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.gambar-box img {
+    width: 100%;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+/* Hover gambar */
+.gambar-box img:hover {
+    transform: scale(1.05);
+}
+
+
+
+
+/* GALERI KIRI */
+.galeri-kiri {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.galeri-kiri img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+.galeri-kiri img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .card {
+        width: 100%;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.backbtn {
+    display: inline-block;
+    background: #ff89bc;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 16px;
+    box-shadow: 4px 4px 10px rgba(255, 255, 255, 0.15);
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    transition: 0.3s;
+}
+
+.backbtn:hover {
+    background: rgb(255, 73, 170);
+    transform: scale(1.08);
+    box-shadow: 0px 6px 14px rgba(0,0,0,0.2);
+}
+
+.sdg17 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 30px auto;
+    max-width: 1000px;
+}
+
+.sdg17 li img {
+    width: 100%;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.sdg17 li img:hover {
+    transform: scale(1.1);
+    opacity: 80%;
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, Arial, sans-serif;
+    background: #ffe7f7;
+}
+
+
+/* HEADER ATAS */
+.header-banner {
+    background: linear-gradient(#ffb7e6, #ffd8f4);
+    text-align: center;
+    padding: 3px 0;
+    color: #7a007a;
+    font-weight: 600;
+    font-size: 26px;
+}
+
+/* NAVIGASI*/
+.subnav {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    gap: 20px;
+    background: #ffffffa8;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(6px);
+    z-index: 100;
+}
+
+.subnav a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: white;
+    border-radius: 12px;
+    font-weight: 500;
+    color: #6a006a;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+/* HOVER TOMBOL SUBNAV */
+.subnav a:hover {
+    transform: scale(1.12);
+    background: #ffaae1;
+    color: white;
+}
+
+.Apaitu {
+    background-color: rgb(252, 112, 159);
+    color: cornsilk;
+    font-size: 35px;
+    font-family: "Lexend";
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+.card1 {
+    width: 90%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: justify;
+    align-items: center;
+}
+
+/* HOVER CARD ANIMASI */
+.card1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+}
+
+/* JUDUL SETIAP BAGIAN */
+.card1 h2 {
+    text-align: center;
+    color: #58008b;
+    font-size: 28px;
+    font-family: "Lexend";
+}
+
+/* PARAGRAF */
+.card1 p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+/* Fotoindo */
+.foto-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.fotoindo {
+    width: 65%;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.foto4 {
+    width: 200px;
+    border-radius: 10px;
+    margin: 10px auto;
+    flex-shrink: 0;
+    gap: 10px;
+}
+
+.foto4e{
+    display: flex;
+    align-items: left;
+    justify-content: center;
+    margin: 20px auto;
+    width: 90%;
+}
+
+.foto4e ul {
+    font-size: 18px;
+    line-height: 1.6;
+    padding-left: 10px;
+    margin-top: 60px;
+}
+
+
+/* CARD SDG */
+.box {
+    width: 85%;
+    margin: 20px auto;
+    background: #92a9ff;
+    padding: 5px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: justify;
+    align-items: center;
+}
+
+/* HOVER CARD ANIMASI */
+.box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+}
+
+/* JUDUL SETIAP BAGIAN */
+.box h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+    font-family: "Lexend";
+}
+
+/* PARAGRAF */
+.box p {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #220880;
+}
+
+.footer-img {
+    width: 100%;
+    margin-top: 50px;
+}
+
+.footer-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+}
+
+/* ========= SECTION LAYOUT ========= */
+.section-beranda {
+    width: 100%;
+    padding: 40px 0;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+/* ========= CARD KIRI ========= */
+.cardkiri {
+    background: white;
+    width: 40%;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    text-align: center;
+}
+
+.cardkiri .judul {
+    font-family: "Lexend";
+    font-size: 30px;
+    color: #00A06B;     /* warna tosca */
+    margin-bottom: 10px;
+}
+
+.cardkiri .subjudul {
+    font-size: 18px;
+    color: #008455;
+    margin-bottom: 20px;
+}
+
+.gambar-box img {
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.gambar-box img:hover {
+    transform: scale(1.05);
+}
+
+
+
+.section-beranda .container {
+    width: 90%;
+    margin: auto;
+    display: flex;
+    gap: 40px;
+    align-items: flex-start; 
+}
+
+/* KIRI */
+.cardkiri {
+    width: 300px;
+    background: white;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.cardkiri .judul {
+    font-family: "Lexend";
+    font-size: 30px;
+    color: #b5096b;
+    margin-bottom: 5px;
+}
+
+.gambar-box img {
+    width: 25;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    transition: 0.3s ease;
+}
+
+.gambar-box img:hover {
+    transform: scale(1.04);
+}
+
+.cardkanan {
+    width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.cardkanan .judul {
+    font-family: "Lexend";
+    font-size: 32px;
+    text-align: center;
+    color: #b5096b;
+    margin-bottom: 3px;
+}
+
+.cardkanan .subjudul {
+    font-size: 22px;
+    text-align: center;
+    margin-bottom: 15px;
+    color: #b5096b;
+    font-weight: 600;
+}
+
+.cardkanan .isi {
+    font-size: 18px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 12px;
+    color: #000000;
+}
+
+.headerA {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+.headerA img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}

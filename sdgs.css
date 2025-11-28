@@ -1,0 +1,412 @@
+.backbtn {
+    display: inline-block;
+    background: #ff89bc;
+    color: white;
+    padding: 12px 22px;
+    border-radius: 12px;
+    text-decoration: none;
+    font-size: 16px;
+    box-shadow: 4px 4px 10px rgba(255, 255, 255, 0.15);
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    transition: 0.3s;
+}
+
+.backbtn:hover {
+    background: rgb(255, 73, 170);
+    transform: scale(1.08);
+    box-shadow: 0px 6px 14px rgba(0,0,0,0.2);
+}
+
+.sdg17 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 30px auto;
+    max-width: 1000px;
+}
+
+.sdg17 li img {
+    width: 100%;
+    border-radius: 12px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.sdg17 li img:hover {
+    transform: scale(1.1);
+    opacity: 80%;
+    box-shadow: 0px 8px 18px rgba(0,0,0,0.2);
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, Arial, sans-serif;
+    background: #ffe7f7;
+}
+
+
+/* HEADER ATAS */
+.header-banner {
+    background: linear-gradient(#ffb7e6, #ffd8f4);
+    text-align: center;
+    padding: 3px 0;
+    color: #7a007a;
+    font-weight: 600;
+    font-size: 26px;
+}
+
+/* NAVIGASI*/
+.subnav {
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+    gap: 20px;
+    background: #ffffffa8;
+    position: sticky;
+    top: 0;
+    backdrop-filter: blur(6px);
+    z-index: 100;
+}
+
+.subnav a {
+    text-decoration: none;
+    padding: 10px 20px;
+    background: white;
+    border-radius: 12px;
+    font-weight: 500;
+    color: #6a006a;
+    box-shadow: 0px 2px 8px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+/* HOVER TOMBOL SUBNAV */
+.subnav a:hover {
+    transform: scale(1.12);
+    background: #ffaae1;
+    color: white;
+}
+
+.Apaitu {
+    background-color: rgb(252, 112, 159);
+    color: cornsilk;
+    font-size: 35px;
+    font-family: "Lexend";
+    text-align: center;
+    margin-bottom: 0px;
+}
+
+/* CARD SDG */
+.card1 {
+    width: 90%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: justify;
+    align-items: center;
+}
+
+/* HOVER CARD ANIMASI */
+.card1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+}
+
+/* JUDUL SETIAP BAGIAN */
+.card1 h2 {
+    text-align: center;
+    color: #58008b;
+    font-size: 28px;
+    font-family: "Lexend";
+}
+
+/* PARAGRAF */
+.card1 p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+/* Fotoindo */
+.foto-container {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.fotoindo {
+    width: 65%;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.foto4 {
+    width: 200px;
+    border-radius: 10px;
+    margin: 10px auto;
+    flex-shrink: 0;
+    gap: 10px;
+}
+
+.foto4e{
+    display: flex;
+    align-items: left;
+    justify-content: center;
+    margin: 20px auto;
+    width: 90%;
+}
+
+.foto4e ul {
+    font-size: 18px;
+    line-height: 1.6;
+    padding-left: 10px;
+    margin-top: 60px;
+}
+
+
+/* CARD SDG */
+.box {
+    width: 85%;
+    margin: 20px auto;
+    background: #92a9ff;
+    padding: 5px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: justify;
+    align-items: center;
+}
+
+/* HOVER CARD ANIMASI */
+.box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+}
+
+/* JUDUL SETIAP BAGIAN */
+.box h2 {
+    text-align: center;
+    color: #ffffff;
+    font-size: 30px;
+    font-family: "Lexend";
+}
+
+/* PARAGRAF */
+.box p {
+    font-size: 22px;
+    line-height: 1.5;
+    color: #220880;
+}
+
+
+
+
+.tempatbagus {
+    background-color: rgb(176, 204, 255);
+    font-weight: bold;
+    font-family: "Lexend";
+    display: inline-block;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 15px;
+    border: 4px solid rgb(61, 79, 214); 
+
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.tempatbagus:hover {
+    background-color: rgb(255, 153, 197);
+    transform: scale(1.05);
+}
+
+/* Tantangan foto */
+.foto-container1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.tantanganfoto {
+    width: 380px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 10px;
+    border: 6px solid #bd065f;
+}
+
+/* CARD SDG */
+.card2 {
+    width: 90%;
+    margin: 30px auto;
+    background:#f6e9ff;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: justify;
+    align-items: center;
+}
+
+/* HOVER CARD ANIMASI */
+.card2:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+}
+
+/* JUDUL SETIAP BAGIAN */
+.card2 h2 {
+    text-align: center;
+    color: #58008b;
+    font-size: 28px;
+    font-family: "Lexend";
+}
+
+/* PARAGRAF */
+.card2 p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+.section-container {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    text-align: justify;
+    border-radius: 18px;
+    border-left: 10px solid #ff87c7;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+
+.info-card h3 {
+    margin-top: 0;
+    color: #7a007a;
+    font-family: "Lexend";
+    font-size: 25px;
+}
+
+.info-card p {
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Hover efek aesthetic */
+.info-card:hover {
+    transform: translateY(-6px);
+    border-left-color: #d1076c;
+    box-shadow: 0 8px 28px rgba(0,0,0,0.12);
+}
+
+.peran-container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 25px;
+    margin: 30px auto;
+    width: 95%;
+}
+
+.peran-card {
+    background: rgb(224, 242, 255);
+    padding: 12px;
+    border-radius: 18px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.1);
+    border-left: 10px solid rgb(142, 204, 252);
+}
+
+.peran-card h3 {
+    margin-top: 0;
+    font-family: "Lexend";
+    font-size: 22px;
+    text-align: center;
+    color:#0f5a90;
+}
+
+.peran-card p{
+    text-align: justify;
+    font-size: 15px;
+}
+
+.solusifoto1 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.solusifoto {
+    width: 280px;
+    height: auto;
+    border-radius: 12px;
+    border: 5px solid #ffd13a;
+    object-fit: cover;
+}
+
+/* CARD SDG */
+.card3 {
+    width: 90%;
+    margin: 30px auto;
+    background:#ffffe9;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    text-align: justify;
+    align-items: center;
+}
+
+/* HOVER CARD ANIMASI */
+.card3:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 6px 30px rgba(0,0,0,0.15);
+}
+
+/* JUDUL SETIAP BAGIAN */
+.card3 h2 {
+    text-align: center;
+    color: #137e2f;
+    font-size: 28px;
+    font-family: "Lexend";
+}
+
+/* PARAGRAF */
+.card3 li {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #000000;
+}
+
+.angkaputus {
+    width: 50%;
+    display: block;
+    margin: 20px auto;
+    transition: 0.3s ease;
+    margin-bottom: 12px;
+}
+
+.angkaputus:hover {
+    transform: scale(1.1);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.295);
+}
+
+html {
+    scroll-behavior: smooth;
+}

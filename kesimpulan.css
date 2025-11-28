@@ -1,0 +1,273 @@
+.header-kerjasama {
+    text-align: center;
+    padding: 30px 0;
+    background: linear-gradient(#a0d0fa, #c5e0f7);
+    color: rgb(0, 11, 114);
+}
+.header-kerjasama h1 {
+    margin: 0px;
+    font-family: "Lexend";
+    font-size: 36px;
+}
+.header-kerjasama p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+    background: #c7e3ff;
+}
+
+.header {
+    height: 118px; 
+    width: auto;
+    background-image: url("ok.png"); 
+    background-size: cover;             
+    background-position: center;      
+    background-repeat: no-repeat;
+    align-items: center;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.navbar img {
+    height: 46px;
+    width: auto;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+    list-style: none;
+    align-items: center;
+    height: 70px;
+    gap: 9px;
+    background: rgba(243, 214, 255, 0.817);
+    backdrop-filter: blur(6px);
+    padding: 5px;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: visible;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-sdg {
+    display: none;
+    position: absolute;
+    top: 60px;
+    background: rgb(255, 250, 207);
+    padding: 10px;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.dropdown-sdg.show {
+    display: block;
+}
+
+.dropdown:hover .dropdown-sdg {
+    display: block;
+}
+
+.dropdown-sdg a {
+    transition: transform 0.2s ease;
+}
+
+.dropdown-sdg img:hover{
+    transform: scale(1.12);
+}
+
+
+@media only screen and (max-width : 768px) {
+    .dropdown-sdg {
+        position: absolute;
+        width: max-content;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nilai-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+li{
+    float: none;
+}
+
+li a{
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+li a:hover{
+    background-color: rgb(96, 3, 171);
+    transform: scale(1.13);
+}
+
+.judulA {
+    background-color: rgb(163, 21, 71);
+    color: rgb(255, 218, 232);
+    font-size: 38px;
+    font-family: "Lexend";
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 4px;
+    padding-bottom: 6px;
+}
+
+.kesimpulan-wrapper {
+    width: 90%;
+    margin: 20px auto 40px;
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: center;
+}
+
+.kesimpulan-img {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.kesimpulan-img img {
+    height: 250px;
+    width: auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.18);
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.kesimpulan-img img:hover {
+    transform: scale(1.06);
+}
+
+.kesimpulan-text {
+    background: #ffffff;
+    padding: 25px;
+    width: 55%;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+    text-indent: 40px;
+    text-align: justify;
+}
+
+
+.refleksi-box {
+    width: 90%;
+    margin: 40px auto;
+    background: rgb(255, 227, 234);
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.12);
+    text-align: justify;
+    text-indent: 40px;
+}
+
+.backbtn {
+    position: fixed;
+    right: 25px;
+    bottom: 25px;
+    padding: 10px 18px;
+    background: #ff4fa9;
+    color: white;
+    border-radius: 12px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.backbtn:hover {
+    background: #3863a4;
+    transform: scale(1.1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.tentang-container {
+    width: 90%;
+    margin: 50px auto;
+}
+
+.tentang-card {
+    background: white;
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    transition: 0.3s ease;
+    border-left: 12px solid #7f3da2;
+}
+
+.tentang-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+}
+
+.tentang-teks h2 {
+    font-family: "Lexend";
+    color: #0a7470;
+    margin-bottom: 10px;
+}
+
+.tentang-teks p {
+    text-align: justify;
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.borderfoto {
+width: 190px;
+height: 190px;
+object-fit: cover;
+
+border: 6px solid crimson;  /* Outline Foto Diri */
+border-radius: 10%;
+cursor: pointer;
+transition: transform 0.3s;
+}
+
+.borderfoto:hover {
+    transform: scale(1.1);
+}
+
+.footer-img {
+    width: 100%;
+    margin-top: 50px;
+}
+
+.footer-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+    margin: 0;
+    padding: 0;
+}

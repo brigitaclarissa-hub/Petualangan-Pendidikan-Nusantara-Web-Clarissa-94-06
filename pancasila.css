@@ -1,0 +1,210 @@
+.header-kerjasama {
+    text-align: center;
+    padding: 30px 0;
+    background: linear-gradient(#90dfe5, #d7f8faf2);
+    color: rgb(0, 78, 114);
+}
+.header-kerjasama h1 {
+    margin: 0px;
+    font-family: "Lexend";
+    font-size: 36px;
+}
+.header-kerjasama p {
+    margin-top: 8px;
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins";
+    background: #bbf4f0;
+}
+
+.header {
+    height: 118px; 
+    width: auto;
+    background-image: url("ok.png"); 
+    background-size: cover;             
+    background-position: center;      
+    background-repeat: no-repeat;
+    align-items: center;
+}
+
+body{
+    margin: 0px;
+    padding: 0px;
+}
+
+
+.navbar img {
+    height: 46px;
+    width: auto;
+}
+
+.navbar {
+    position: sticky;
+    top: 0;
+    display: flex;
+    justify-content: center;
+    z-index: 100;
+    list-style: none;
+    align-items: center;
+    height: 70px;
+    gap: 9px;
+    background: rgba(243, 214, 255, 0.817);
+    backdrop-filter: blur(6px);
+    padding: 5px;
+}
+
+ul{
+    list-style-type: none;
+    margin: 0px;
+    padding: 0px;
+    overflow: visible;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown-sdg {
+    display: none;
+    position: absolute;
+    top: 60px;
+    background: rgb(255, 250, 207);
+    padding: 10px;
+    border-radius: 10px;
+    z-index: 100;
+}
+
+.dropdown-sdg.show {
+    display: block;
+}
+
+.dropdown:hover .dropdown-sdg {
+    display: block;
+}
+
+.dropdown-sdg a {
+    transition: transform 0.2s ease;
+}
+
+.dropdown-sdg img:hover{
+    transform: scale(1.12);
+}
+
+
+@media only screen and (max-width : 768px) {
+    .dropdown-sdg {
+        position: absolute;
+        width: max-content;
+    }
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nilai-wrapper {
+        grid-template-columns: 1fr;
+    }
+}
+
+li{
+    float: none;
+}
+
+li a{
+    display: block;
+    padding: 8px 16px;
+    text-decoration: none;
+}
+
+li a:hover{
+    background-color: rgb(96, 3, 171);
+    transform: scale(1.13);
+}
+
+.judulA {
+    background-color: rgb(82, 13, 122);
+    color: rgb(255, 218, 232);
+    font-size: 38px;
+    font-family: "Lexend";
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 4px;
+    padding-bottom: 6px;
+}
+
+
+.sdgs-box {
+    width: 90%;
+    margin: 30px auto;
+    background: #e8f7ff;
+    border-left: 8px solid #0f3f84;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+    font-size: 16px;
+    line-height: 1.7;
+    color: #011d40;
+    font-family: "Poppins";
+    text-align: justify;
+}
+
+.nilai-wrapper {
+    width: 90%;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.nilai-card {
+    background: white;
+    padding: 20px;
+    border-radius: 18px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+    transition: 0.3s;
+    text-align: center;
+}
+
+.nilai-card:hover {
+    transform: translateY(-6px);
+}
+
+.nilai-img {
+    height: 150px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+.nilai-card ul {
+    list-style-type: circle;
+    padding-left: 18px;
+    text-align: justify;
+}
+
+
+
+.backbtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #ff89bc;
+    padding: 10px 18px;
+    border-radius: 12px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+    font-size: 16px;
+}
+.backbtn:hover {
+    background: #059887;
+    transform: scale(1.1);
+}
+
+html {
+    scroll-behavior: smooth;
+}

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<head>
+    <title>IL KECIL</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Lexend:wght@400;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="kerjasama.css">
+</head>
+<body>
+    <!-- NAVIGATOR -->
+        <ul class="navbar">
+            <li><a href="webilkecil.html"><img src="nav/beranda.png"></a></li>
+        
+            <!-- Tombol SDG -->
+                <li class="dropdown" onmouseleave="document.getElementById('sdgmenu').classList.remove('show')">
+                <a href="sdgs.html" onmouseenter="toggleDropdown('sdgmenu')"><img src="nav/sdgs.png"></a>
+            
+                <ul id="sdgmenu" class="dropdown-sdg">
+                <li><a href="sdgs.html#tujuan"><img src="nav/tujuan.png"></a></li>
+                <li><a href="sdgs.html#kondisi"><img src="nav/kondisi.png"></a></li>
+                <li><a href="sdgs.html#tantangan"><img src="nav/tantangan.png"></a></li>
+                <li><a href="sdgs.html#solusi"><img src="nav/solusi.png"></a></li>
+                </ul>
+            </li>
+
+            <!-- Tombol Kerja Sama -->
+                <li class="dropdown" onmouseleave="document.getElementById('kerjasamamenu').classList.remove('show')">
+                <a href="kerjasama.html" onmouseenter="toggleDropdown('kerjasamamenu')"><img src="nav/kerjasama.png"></a>
+                
+                <ul id="kerjasamamenu" class="dropdown-sdg">
+                <li><a href="kerjasama.html#bilateral"><img src="nav/bilateral.png"></a></li>
+                <li><a href="kerjasama.html#regional"><img src="nav/regional.png"></a></li>
+                <li><a href="kerjasama.html#multilateral"><img src="nav/multilateral.png"></a></li>
+                </ul>
+            </li>
+            
+            <li><a href="pancasila.html"><img src="nav/nilapancasila.png"></a></li>
+            
+            <!-- Tombol Kesimpulan -->
+                <li class="dropdown" onmouseleave="document.getElementById('kesimpulanmenu').classList.remove('show')">
+                <a href="kesimpulan.html" onmouseenter="toggleDropdown('kesimpulanmenu')"><img src="nav/kesimpulan.png"></a>
+                
+                <ul id="kesimpulanmenu" class="dropdown-sdg">
+                <li><a href="kesimpulan.html#kesimpulan"><img src="nav/kesimpulan2.png"></a></li>
+                <li><a href="kesimpulan.html#refleksi"><img src="nav/refleksi.png"></a></li>
+                <li><a href="kesimpulan.html#penulis"><img src="nav/penulis.png"></a></li>
+                </ul>
+            </li>
+
+            <li><a href="dokumen.html"><img src="nav/dokumen.png"></a></li>
+        </ul>
+
+
+<!-- 🔹 HEADER -->
+<header class="header-kerjasama">
+    <h1>🤝 Kerja Sama dalam SDG 4</h1>
+    <p>Mewujudkan Pendidikan Berkualitas Melalui Kolaborasi Global</p>
+</header>
+
+<h2 class="judulA">📢 Kerja Sama Internasional 🙌🏻</h2>
+<div class="kerja-container">
+<div class="tiga-card-row">
+    <div class="card-kerja kecil">
+        <h2>👥Kerja Sama Bilateral</h2>
+        <p>Kerja sama ini terjadi antara <strong>dua negara</strong>, di mana kedua pihak terlibat secara langsung dalam perundingan, pertukaran, atau proyek bersama. Dalam bidang pendidikan, kerja sama ini meliputi beasiswa, pertukaran pelajar, pelatihan guru, dan riset pendidikan antara Indonesia dan satu negara mitra.</p>
+        <ul class="squareawal">
+            <li>Tujuan kerjasama bilateral adalah untuk saling menguntungkan kedua negara. Kerjasama ini mencakup berbagai bidang seperti politik, ekonomi, keamanan, dan sosial budaya, serta bertujuan untuk mempererat hubungan diplomatik dan memperkuat posisi kedua negara di dunia internasional.</</li>
+        </ul>
+    </div>
+
+    <div class="card-kerja kecil">
+        <h2>🌐 Kerja Sama Regional</h2>
+        <p>Kerja Sama Regional melibatkan sekelompok negara dalam <strong>satu wilayah geografis yang sama (misalnya Asia Tenggara, Asia-Pasifik).</strong></p>
+        <ul class="squareawal">
+            <li>Tujuan kerja sama regional adalah untuk mengatasi masalah yang spesifik bagi wilayah tersebut, memperkuat integrasi ekonomi, politik, atau keamanan, serta mempromosikan pertumbuhan ekonomi yang berkelanjutan.</li>
+        </ul>
+    </div>
+
+    <div class="card-kerja kecil">
+        <h2>🏛️ Kerja Sama Multilateral</h2>
+        <p>Kerja sama multilateral melibatkan <strong>lebih dari dua negara dan seringkali difasilitasi oleh organisasi internasional seperti PBB, WTO, dan IMF.</strong> 
+        </p>
+        <ul class="squareawal">
+            <li>Ciri-ciri kerja sama ini adalah melibatkan minimal tiga negara atau lebih, sehingga lebih kompleks daripada kerja sama bilateral (antara dua negara). Keuntungan dari kerja sama multilateral adalah bahwa ia memungkinkan negara-negara dengan kepentingan dan kapasitas yang berbeda untuk berkontribusi dalam mencari solusi yang dapat diterima secara global.</li>
+        </ul>
+    </div>
+
+</div>
+</div>
+
+<h2 class="judulbilateral">📍Kerja Sama Bilateral</h2>
+<div class="bilateralsectionA" id="bilateral">
+    <div class="bilateral-card">
+        <div class="bilateral-img">
+            <img src="bilateral1.jpeg" alt="gambar">
+        </div>
+        <div class="bilateral-text">
+            <h2>1. Kerjasama Bilateral antara Tiongkok dan Indonesia: Pengembangan Kurikulum dan Pertukaran Pelajar</h2>
+            <p>Di tingkat internasional, kerja sama antara Tiongkok dan Indonesia di bidang pendidikan dapat memperkuat hubungan bilateral kedua negara dan meningkatkan pemahaman lintas budaya. Pertukaran pelajar antara Tiongkok dan Indonesia dapat memberikan siswa pengalaman belajar yang berharga dan memungkinkan mereka untuk lebih memahami budaya, bahasa, dan sistem pendidikan di negara masing-masing</p>  
+            <p>Pengembangan kurikulum yang terpadu juga dapat menciptakan program pendidikan yang relevan dan relevan dengan perkembangan global. Kolaborasi ini mungkin melibatkan pengenalan mata pelajaran baru, teknologi terkini dan metode pengajaran baru. Selain itu, strategi pengajaran terpadu dapat mencakup pelatihan guru, pertukaran guru dan pengembangan sumber daya pendidikan. Hal ini dapat meningkatkan kualitas pendidikan di kedua negara, mendukung pengembangan sumber daya manusia yang baik dan membantu mencapai Tujuan Pembangunan Berkelanjutan.</p>
+        </div>
+    </div>
+
+    <div class="bilateral-card">
+        <div class="bilateral-img">
+            <img src="bilateral2.jpeg" alt="gambar">
+        </div>
+        <div class="bilateral-text">
+            <h2>2. Kerjasama Bilateral antara Indonesia dengan Jepang: Pertukaran Pelajar dan Pengajar</h2>
+            <p>Dalam bidang pendidikan, salah satu bentuk kerjasama antar dua negara ini adalah adanya pengaplikasian pertukaran pelajar dan pengajar. Salah satu program yang mendukung kerja sama ini adalah <i>The Japan-East Asia Network of Exchange for Students and Youths.</i> Program ini merupakan program pemerintah Jepang dengan mengundang pemuda dan pelajar Indonesia ke Jepang dan berlangsung selama lima tahun. Program ini diadakan setiap tahunnya dan mengundang sekitar 6000 pemuda atau pelajar seluruh Asia Timur sebagai pesertanya, di bawah koordinasi Japan Foundation, AFS, dan DICE.</p>
+        </div>
+    </div>
+
+</div>
+
+
+<h2 class="judulregional">🌐 Kerja Sama Regional</h2>
+<div class="regional-wrapper" id="regional">
+
+    <div class="regional-card">
+        <img src="act.jpg" class="regional-img">
+        <h3 class="regional-title"><strong>1️⃣<i> ASEAN Council of Teachers (ACT) </i>🧑🏻‍🏫</strong></h3>
+        <p class="regional-isi">Melalui ACT, Indonesia bekerja sama dengan guru-guru dari negara ASEAN lainnya untuk berbagi praktik terbaik dalam pendidikan, metode pengajaran inovatif, dan pengembangan kurikulum. Dengan adanya pertukaran ini, para guru dapat menyesuaikan metode pengajaran mereka agar sesuai dengan kebutuhan siswa-siswi ASEAN yang semakin beragam.</p>
+        <p class="regional-isi">Lalu, Indonesia bersama negara anggota ACT lainnya memperjuangkan peningkatan kesejahteraan guru di kawasan ASEAN. ACT juga telah menjadi wadah bagi para guru untuk membahas isu-isu seperti gaji, perlindungan kerja, serta hak-hak profesional. ACT pun menjadi wadah penting bagi guru-guru ASEAN untuk mempererat solidaritas di tengah keberagaman budaya di Asia Tenggara</p>
+    </div>
+
+    <div class="regional-card">
+        <img src="aun.jpg" class="regional-img">
+        <h3 class="regional-title"><strong>2️⃣<i> ASEAN University Network (AUN) </i>🎓</strong></h3>
+        <p class="regional-isi">Indonesia memainkan peran aktif dalam ASEAN University Network (AUN), sebuah jaringan yang bertujuan untuk meningkatkan kualitas dan kolaborasi di antara universitas-universitas terkemuka di ASEAN. Sebagai anggota AUN, Indonesia berfokus pada peningkatan standar pendidikan tinggi, mobilitas mahasiswa, pertukaran akademik, serta kolaborasi penelitian di kawasan Asia Tenggara.</p>
+        <p class="regional-isi">Dampak positif dari AUN ini adalah universitas-universitas Indonesia yang tergabung dalam AUN dapat berkolaborasi untuk mengembangkan standar pendidikan tinggi yang kompetitif di tingkat ASEAN dan internasional. Kini, universitas-universitas Indonesia juga dapat berpartisipasi dalam proyek penelitian bersama dengan universitas ASEAN lainnya dalam program ini.</p>
+    </div>
+
+    <div class="regional-card">
+        <h3 class="regional-title"><strong>Fungsi dan Tantangan Kerja Sama Regional</strong></h3>
+        <h4 class="regional-titleB">⚙️ Fungsi</h4>
+        <ol class="regional-isi">
+            <li>Meningkatkan Kualitas Pendidikan di kawasan Asia Tenggara, misalnya dengan menaikkan standar dan mengembangkan kurikulum pendidikan.</li>
+            <li>Meningkatkan daya saing negara-negara ASEAN di kancah internasional melalui penyaluran teknologi dan pengetahuan di antara negara-negara ASEAN.</li>
+            <li>Memperkuat persatuan dan kesatuan antar negara-negara ASEAN dengan meningkatkan kerjasama dalam bidang penelitian dan pengembangan budaya.</li>
+        </ol>
+        <br>
+        <h4 class="regional-titleB">🔍 Tantangan yang Dihadapi</h4>
+        <ol class="regional-isi">
+            <li><strong>Perbedaan Sistem Pendidikan</strong>
+                <br>
+                Setiap negara di ASEAN memiliki sistem pendidikan yang berbeda, baik dalam hal kurikulum, metode pengajaran, maupun standar evaluasi. Contohnya, apa yang dianggap sebagai kualitas pendidikan di satu negara mungkin berbeda dengan standar di negara lain di kawasan ASEAN.
+            </li>
+            <li><strong>Kualitas Pendidikan yang Beragam</strong>
+                <br>
+                Beberapa negara memiliki sistem pendidikan yang kuat dan berkualitas tinggi, sementara yang lain masih berjuang dengan masalah pendidikan dasar. Ketidakmerataan ini dapat menghambat kolaborasi dan integrasi pendidikan di tingkat regional.
+            </li>
+            <li><strong>Kendala Bahasa dan Budaya</strong>
+                <br>
+                ASEAN terdiri dari negara-negara dengan bahasa dan budaya yang beragam. Kendala bahasa dapat menjadi penghalang dalam komunikasi. Selain itu, perbedaan budaya dapat memengaruhi cara pengajaran materi pendidikan.
+            </li>
+        </ol>
+    </div>
+
+</div>
+
+<h2 class="judulmultilateral">🗺️ Kerja Sama Multilateral</h2>
+<div class="multi-wrapper" id="multilateral">
+
+    <div class="multi-card">
+        <img src="multi1.png" class="multi-img">
+        <h3 class="multi-title"><strong>✎ UNESCO dan IGCN Bekerja Sama untuk Masa Depan Pendidikan di Indonesia 🫱🏼‍🫲🏽</strong></h3>
+        <p class="multi-isi">Pada tanggal 28 Februari 2023, UNESCO <i>(United Nations Educational, Scientific and Cultural Organization)</i> dan IGCN <i>(Indonesia Global Compact Network)</i> menandatangani Kerangka Perjanjian di Kantor PBB di Jakarta. Kemitraan ini akan memungkinkan kerja sama antara UNESCO dan IGCN untuk mendukung upaya peningkatan akses dan kualitas pendidikan di Indonesia melalui peningkatan kapasitas dan pelatihan bagi kepala sekolah dan guru untuk meningkatkan manajemen sekolah, serta pengajaran dan materi pembelajaran yang sejalan dengan kurikulum nasional.</p>
+        <p class="multi-isi"><strong>Pekerjaan UNESCO</strong> mempromosikan budaya perdamaian, merayakan keberagaman dan membela hak asasi manusia sambil mencakup pengembangan pendidikan berkualitas mulai dari prasekolah hingga pendidikan tinggi dan seterusnya.</p>
+        <p class="multi-isi"><strong>Misi IGCN</strong> adalah untuk mempromosikan, memfasilitasi dan mengarusutamakan implementasi 10 Prinsip Global Compact PBB di Indonesia yang mencakup bidang hak asasi manusia, ketenagakerjaan, lingkungan hidup, dan antikorupsi. IGCN meyakini bahwa <strong>peningkatan kualitas pendidikan yang setara dan merata</strong> diperlukan untuk mencapai SDG4 (Pendidikan Berkualitas untuk Semua).</p>
+    </div>
+
+    <div class="multi-card">
+        <img src="multi2.png" class="multi-img">
+        <h3 class="multi-title"><strong>✎UNICEF & Pemerintah Indonesia dalam Program Pendidikan Remaja🏆</strong></h3>
+        <p class="multi-isi">Anak dan remaja yang berasal dari keluarga miskin, penyandang disabilitas dan mereka yang tinggal di daerah terpencil dan tertinggal di negara ini paling berisiko putus sekolah. UNICEF bekerja di Indonesia dengan dukungan pendanaan multilateral dari berbagai negara donor (Jepang, Belanda, Australia, dan sebagainya).</p>
+        <p class="multi-isi">UNICEF bekerja sama dengan Pemerintah Indonesia berupaya <strong> meningkatkan akses terhadap layanan pendidikan berkualitas untuk anak dan remaja yang paling terpinggirkan </strong> berusia 3-18 tahun, termasuk anak dan remaja dengan disabilitas dan mereka yang berada dalam situasi kemanusiaan. Mengurangi tingginya jumlah anak yang tidak bersekolah (ATS) tetap menjadi prioritas utama bagi Indonesia untuk mencapai Tujuan Pembangunan Berkelanjutan 4 yang inklusif dan berkeadilan pada tahun 2030.</p>
+        <p class="multi-isi">Programnya mencakup:</p>
+        <ul class="squaremulti">
+            <li>Pendidikan darurat untuk bencana</li>
+            <li>Akses sekolah bagi anak miskin & disabilitas</li>
+            <li>Digitalisasi pembelajaran</li>
+            <li>Peningkatan kualitas guru</li>
+        </ul>
+    </div>
+
+</div>
+
+<!-- BUTTON KEMBALI -->
+<a href="webilkecil.html" class="backbtn">⬅️ Kembali ke Halaman Utama</a>
+
+
+<script>
+    function toggleDropdown(id) {
+        document.getElementById(id).classList.toggle("show");
+    }
+</script>
+
+</body>
+</html>
